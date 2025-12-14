@@ -1,0 +1,7 @@
+{
+  "name": "AI Analyst & Coordinator",
+  "description": "An AI-powered adaptive workspace for Project Coordinators and Business Analysts to automate documentation, risk analysis, and communication.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
